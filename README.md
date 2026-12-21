@@ -69,7 +69,7 @@
 |:------:|:-----------:|:-----:|
 | ③ **Ph.D.** Materials Science & Engineering | 🏛️ University of Washington, Seattle | Materials science · Data science |
 | ② **M.Sc.** Chemistry — [Erasmus Mundus (i-MESC)](https://i-mesc.eu/fileadmin/user_upload/i-MESC_leaflet_2025.pdf) | 🌍 WUT · UPS · UPJV (Poland & France) | Energy storage & conversion |
-| ① **B.Sc.** Chemistry — Honor Program | 🏫 Ho Chi Minh University of Science | Physical chemistry |
+| ① **B.Sc.** Chemistry — Honor Program | 🏫 Ho Chi Minh University of Science | Chemistry |
 
 </div>
 
